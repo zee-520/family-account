@@ -1,0 +1,5 @@
+[requirements]
+streamlit
+pandas
+supabase
+streamlit-autorefresh
