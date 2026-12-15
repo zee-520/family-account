@@ -1,5 +1,4 @@
-[requirements]
 streamlit
 pandas
-supabase
+supabase-py
 streamlit-autorefresh
